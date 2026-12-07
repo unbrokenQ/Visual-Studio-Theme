@@ -1,12 +1,12 @@
 {
-  "name": "@programingjd/darcula-2018",
-  "description": "Darcula 2018 theme for Yaak",
-  "displayName": "Darcula 2018 Theme",
+  "name": "@unbrokenq/visual-studio-theme",
+  "description": "VS Code Dark Modern theme for Yaak",
+  "displayName": "VS Code Dark Modern Theme",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/programingjd/yaak-darcula-2018-theme.git"
+    "url": "https://github.com/unbrokenQ/Visual-Studio-Theme.git"
   },
   "scripts": {
     "build": "yaakcli build"
